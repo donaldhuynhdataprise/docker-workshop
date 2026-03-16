@@ -13,6 +13,6 @@ COPY pyproject.toml uv.lock .python-version ./
 #ensures environment in container is the same as venv 
 RUN uv sync --locked
 
-COPY main.py . 
+COPY ingest_data.py . 
 
-ENTRYPOINT [ "python", "main.py"]
+ENTRYPOINT [ "python", "ingest_data.py"]
